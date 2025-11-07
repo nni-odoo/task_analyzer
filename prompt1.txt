@@ -1,0 +1,11 @@
+You are given a data in JSON format with the following attribute as explanations:
+
+
+'id': task id (int),
+'name': task name (str),
+'effective_horus': time spent in terms of hours (float)
+
+
+The data is as follows: {data}
+
+Can you give me the total hours spent on the project by adding up all effective hours. Can you double-check to make sure there is no duplicate task ID in the calculation as well.
